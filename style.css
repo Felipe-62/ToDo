@@ -1,0 +1,131 @@
+body{
+
+    background: url("./img/img-fundo.jpg");
+    background-size: 850px 450px;
+     height: 80vh;         
+    display: flex;
+    justify-content: center; 
+    align-items: center ;
+
+}
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+   
+
+}
+
+.conteiner{
+    box-sizing: content-box;
+    background-color: #B0C4DE;
+    padding: 20px;
+     margin-right: 120px;
+     border-radius: 8px;
+
+     
+
+}
+
+.bau{
+
+    background-color: #ffffff;
+    margin-bottom: 25px;
+     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+     justify-content: space-around; 
+    border-radius: 5px;
+    padding: 5px;
+    width: 280px;
+    cursor: pointer;box-sizing: border-box;
+    
+
+}
+
+.lista{
+
+  width: 100%;
+  list-style: none;
+  margin-top: 25px;
+
+
+}
+
+
+input{
+     
+    width: 170px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    
+
+
+}
+
+button{
+
+ 
+  height: 23px;
+  width: 70px;
+  border-radius: 5px;
+  border: none;
+  font-size: 10px;
+  color: #000000;
+  font-weight: 550;
+   margin-left: 25px;
+  cursor: pointer;
+  background-color: #cfdbdb;
+   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: 0.3s;
+
+
+}
+ 
+button:hover {
+
+background-color: #4682B4;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+
+
+}
+
+button:active{
+
+    opacity: 0.5;
+}
+
+
+
+img{
+   
+ width: 20px;
+  height: 20px;
+  cursor: pointer;
+  background-color: aliceblue;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out ;
+
+
+}
+
+.bau:hover img{
+
+  opacity: 1;
+
+
+}
+
+.done{
+
+background-color: #4682B4;
+text-decoration: line-through;
+
+
+}
+
